@@ -1,4 +1,0 @@
-OKxmoon是第一个基于OKc协议的社区代币。OKxmoon协议是由一个匿名团队开发的。OKxmoon协议开发的背景是，OKxmoon团队认为OKT Token的价值被严重低估了！
-作为全球排名第二的交易所（数据来自coinmarketcap），OK日均交易量为100亿美元，仅低于排名第二的币安400亿美元交易量。
-作为一家智能连锁店，OKC目前拥有70亿美元的TVL，位居世界第三。第一个是ETH的TVL是530亿美元，第二个是BSC的TVL是250亿美元。
-OKxmoon团队认为，目前OKT Token的合理估值至少是OKT的1/4，OKT Token的目标价格至少为60美元。因此，该团队在OKC上开发了OKxmoon协议，以帮助锁定OKT令牌并协助OKT达到60美元。让OKC超越ETH和BSC，成为全球最大的智能链！
